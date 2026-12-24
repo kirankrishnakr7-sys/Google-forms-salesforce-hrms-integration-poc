@@ -1,0 +1,26 @@
+# Secrets and local configuration
+.env
+.env.*
+*.key
+*.pem
+secrets/
+credentials/
+script-properties*
+appsscript.local.json
+
+# Applicant and business data
+applicant-data/
+resumes/
+uploads/
+*.csv
+*.xlsx
+*.xls
+*.pdf
+*.doc
+*.docx
+
+# Local/editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
